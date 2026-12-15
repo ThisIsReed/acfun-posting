@@ -1,0 +1,4 @@
+interface:
+  display_name: "AcFun 视频投稿"
+  short_description: "为 AcFun 视频选择分区、准备简介与封面，并用 Windows 凭据投稿"
+  default_prompt: "使用 $acfun-posting 帮我准备这条 AcFun 视频的投稿资料。"
